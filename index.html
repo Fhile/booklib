@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book Catalog</title>
+    <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+<div class="container">
+    <header class="header">
+        <h1>Каталог книг</h1>
+
+        <form id="searchForm" class="search-form">
+            <input id="searchInput" type="text" placeholder="Введите название книги, автора или ключевое слово"/>
+            <button type="submit">Найти</button>
+        </form>
+        <p id="status" class="status">Введите запрос</p>
+    </header>
+
+    <main class="layout">
+        <section>
+            <h2>Результаты поиска</h2>
+            <div id="results" class="books-grid"></div>
+        </section>
+
+        <aside class="favorites">
+            <h2>Избранное</h2>
+            <div id="favoritesList" class="favorites-list"></div>
+        </aside>
+    </main>
+</div>
+
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
